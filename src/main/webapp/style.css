@@ -1,0 +1,21 @@
+@charset "UTF-8";
+body{
+    background:#f4f4f4;
+    font-family:Arial;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    padding:15px;
+}
+
+.form-container{
+    max-width:400px;
+    margin:auto;
+    margin-top:50px;
+}
